@@ -1,0 +1,41 @@
+name: Profil istatistikleri
+
+on:
+  schedule:
+    - cron: '27 21 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-activity
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Katkı takvimini al ve grafikleri çiz
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/activity.mjs "$GITHUB_REPOSITORY_OWNER" "$RUNNER_TEMP"
+      - name: Grafikleri ayrı bir dalda yayımla
+        run: |
+          if git ls-remote --exit-code --heads origin activity; then
+            git fetch --depth=1 origin refs/heads/activity
+            git switch -c activity FETCH_HEAD
+          else
+            git switch --orphan activity
+          fi
+          cp "$RUNNER_TEMP/activity.svg" "$RUNNER_TEMP/activity-mobile.svg" .
+          git add activity.svg activity-mobile.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Günlük katkı grafiğini yenile"
+          git push origin HEAD:activity
