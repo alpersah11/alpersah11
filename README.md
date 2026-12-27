@@ -34,3 +34,12 @@
 [Deneyimlerim ve eğitimim ↗](https://www.alpersah.com/#experience)
 
 </details>
+
+## GitHub’da son bir yıl
+
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/alpersah11/alpersah11/activity/activity-mobile.svg">
+  <img src="https://raw.githubusercontent.com/alpersah11/alpersah11/activity/activity.svg" width="100%" alt="Toplam katkı, aktif gün, en uzun seri ve günlük rekor. Turuncu yılan katkı takvimindeki renkli kareleri topluyor.">
+</picture>
+</p>
