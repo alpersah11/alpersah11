@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img">
+<title>Deployes</title>
+
+<g stroke="#10281f" stroke-width="2.6">
+
+<path d="M24 35L7 32Q9 23 18 20L32 19M31 42L34 57Q44 53 45 46L46 32" fill="#ff9757"/>
+<path d="M18 35Q37 3 58 6Q59 32 30 46Z" fill="#fff5da"/>
+<path d="M39 11Q48 5 58 6Q59 16 54 25Z" fill="#8ac6e4"/>
+<circle cx="38" cy="26" r="5.4" fill="#8ac6e4"/>
+<path d="M15 40Q6 41 5 59Q21 57 25 49Z" fill="#ff9757"/>
+<path d="M22 42L32 32" stroke-width="3.6"/>
+</g>
+</svg>

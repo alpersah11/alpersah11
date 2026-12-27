@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img">
+<title>PyLab</title>
+
+<g stroke="#10281f" stroke-width="2.6">
+
+<rect x="5" y="11" width="55" height="46" rx="7" fill="#10281f"/>
+<rect x="3" y="8" width="55" height="46" rx="7" fill="#d8f38e"/>
+<path d="M3 22H58V15Q58 8 51 8H10Q3 8 3 15Z" fill="#fff5da"/>
+<path d="M10 15h.3M16 15h.3M22 15h.3" stroke-width="3.4"/>
+<path d="M21 32L14 38L21 44M40 32L47 38L40 44M33 30L28 46" stroke-width="3.6"/>
+</g>
+</svg>

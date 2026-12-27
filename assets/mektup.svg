@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img">
+<title>Geleceğe Mektup</title>
+
+<g stroke="#10281f" stroke-width="2.6">
+
+<g transform="rotate(-9 32 32)">
+<rect x="7" y="18" width="53" height="37" rx="5" fill="#10281f"/>
+<rect x="5" y="15" width="53" height="37" rx="5" fill="#fff5da"/>
+<path d="M7 50L28 31H35L56 50" fill="#f0d59c"/>
+<path d="M6 18L29 36Q32 38 35 36L57 18" fill="#fff5da"/>
+<circle cx="32" cy="35" r="7" fill="#ff9757"/></g>
+<path d="M47 1Q47 11 56 12Q47 13 47 23Q46 13 38 12Q46 11 47 1Z" fill="#d8f38e" stroke-width="2"/>
+</g>
+</svg>

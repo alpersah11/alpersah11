@@ -1,149 +1,36 @@
-<div align="center">
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/kapak-mobil.svg">
+  <img src="./assets/kapak.svg" width="100%" alt="Alper Şahin · Bilgisayar Mühendisi · Python, Django ve yapay zekâ">
+</picture>
+</p>
 
-# 👋 Merhaba, Ben Alper Şahin! 🚀
+<p align="center">
+  <a href="https://www.alpersah.com/"><img src="./assets/site.svg" width="120" alt="Portföy"></a>&nbsp;<a href="https://www.linkedin.com/in/alpersahin11/"><img src="./assets/linkedin.svg" width="120" alt="LinkedIn"></a>
+  <a href="https://www.kaggle.com/alpersah11"><img src="./assets/kaggle.svg" width="120" alt="Kaggle"></a>&nbsp;<a href="mailto:alpersahin6363@gmail.com"><img src="./assets/eposta.svg" width="120" alt="E-posta"></a>
+</p>
 
-### 🧠 Deep Learning & Django Developer 🐍
+**Merhaba, ben Alper.** Python ve Django ile web uygulamaları geliştiriyorum. Üretim ve insan kaynakları yazılımları üzerinde çalıştım. Bugünlerde öğrenciler için yapay zekâ destekli araçlar tasarlıyorum.
 
-[![Portfolio](https://img.shields.io/badge/%F0%9F%8C%90_alpersah.com-9b4dca?style=for-the-badge&logoColor=white)](https://alpersah.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/alpersahin11)
-[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://kaggle.com/alpersah11)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alpersahin6363@gmail.com)
+## Proje defterim
 
-<img src="https://komarev.com/ghpvc/?username=alpersah11&label=Ziyaret%C3%A7i&color=ff69b4&style=flat-square" alt="view counter" />
+<a href="https://patika.alpersah.com/"><img align="middle" src="./assets/pylab.svg" width="34" alt="">&nbsp; <strong>PyLab ↗</strong></a> &nbsp; `React` `Docker`<br>Python alıştırmalarını tarayıcıda çöz, test sonuçlarını gör ve takıldığında yapay zekâdan ipucu al.
 
-</div>
+<a href="https://mulakid.alpersah.com/"><img align="middle" src="./assets/mulakid.svg" width="34" alt="">&nbsp; <strong>Mülakid ↗</strong></a> &nbsp; `Django` `React`<br>İlkokul öğrencileri, topladıkları kanıtlarla yapay zekâ karakterlerini ikna etmeye çalışıyor.
 
----
+<a href="https://github.com/aliicolak/deployes"><img align="middle" src="./assets/deployes.svg" width="34" alt="">&nbsp; <strong>Deployes ↗</strong></a> &nbsp; `Go` `Angular`<br>Ali Çolak’la geliştirdiğimiz açık kaynaklı araçla GitHub projelerini kendi sunucunda yayına al.
 
-## 🎯 Ben Kimim?
+<a href="https://mektup.alpersah.com/"><img align="middle" src="./assets/mektup.svg" width="34" alt="">&nbsp; <strong>Geleceğe Mektup ↗</strong></a> &nbsp; `Celery`<br>Kendine ya da sevdiklerine bir mektup yaz. Gönderim gününü sen seç.
 
-**Derin Öğrenme** modellerini tasarlama ve bunları **Django** ile ölçeklenebilir web uygulamalarına entegre etme konusunda uzmanlaşmış bir **Bilgisayar Mühendisiyim**.
-
-```python
-class AlperSahin:
-    def __init__(self):
-        self.name = "Alper Şahin"
-        self.role = "Computer Engineer"
-        self.focus = ["Deep Learning", "Computer Vision", "Django"]
-        self.coffee_per_day = float("inf")
-        self.website = "https://alpersah.com"
-    
-    def say_hi(self):
-        print("Profilime hoş geldiniz! 🚀")
-    
-    def random_fact(self):
-        import random
-        facts = [
-            "Sabah kahvesi içmeden commit atmam ☕",
-            "Hata alınca 'güzel feature bu' derim",
-            "Gece 3'te 'bir şey denicem' en tehlikeli cümledir",
-            "Kod çalışıyorsa dokunma! Technical debt diye geçer",
-            "Docker bildiğim en iyi restart aracıdır",
-            "pip install yapıp sudo istemeseydi keşke",
-        ]
-        return random.choice(facts)
-
-me = AlperSahin()
-print(me.say_hi())
-print(f"Fun fact: {me.random_fact()}")
-```
-
----
-
-## 🧠 AI & Deep Learning
-
-> Model geliştirme yetkinliklerim
-
-- 🔬 Custom CNN / Transformer mimarileri
-- 👁️ Görüntü İşleme & Computer Vision
-- 💬 Doğal Dil İşleme (NLP)
-- ⚡ Model optimizasyonu & deployment
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-
----
-
-## 🌐 Web Development
-
-> AI modellerini hayata geçirme yetkinliklerim
-
-- 🔗 Django REST Framework ile API geliştirme
-- 🤖 AI modellerini web'e entegre etme
-- 💻 Full-stack uygulama geliştirme
-- 🚀 Hızlı prototipleme & ürün geliştirme
-
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
----
-
-## 🌐 Kişisel Website
-
-### ✨ [alpersah.com](https://alpersah.com) ✨
-
-*Projelerimi, deneyimlerimi ve daha fazlasını keşfetmek için ziyaret edin!*
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-[![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=alpersah11&theme=tokyonight)](https://github.com/alpersah11)
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=alpersah11&theme=tokyonight&hide_border=true&background=0D1117&stroke=FF69B4&ring=FF69B4&fire=FF69B4&currStreakLabel=FF69B4)](https://git.io/streak-stats)
-
-</div>
-
----
+[**Tüm projeler ve teknik ayrıntılar →**](https://www.alpersah.com/#projects)
 
 <details>
-<summary><b>🤣 Rastgele Kedi GIF'i (çok önemli)</b></summary>
-<br>
+<summary><strong>Deneyimim ve kullandığım araçlar</strong></summary>
 
-![kedi](https://cataas.com/cat/gif?t=s)
+- **Web ve altyapı** · Django REST Framework ile API geliştiriyor, React ile arayüzlerini hazırlıyorum. Verileri PostgreSQL’de tutuyor, arka plan işlerini Celery ve Redis ile yönetiyorum.
+- **Kurumsal yazılım** · Panova’da C# ve WinForms ile üretim süreçlerini takip eden bir ERP geliştirdim. Otechsoft’ta insan kaynakları yazılımının Django altyapısı ve sistem mimarisi üzerinde çalıştım.
+- **Yapay zekâ** · Araç fotoğraflarında hasar tespiti ve görüntülerde ürün tanıma üzerine çalıştım. Derin öğrenme ve görüntü işleme projelerinde PyTorch ve OpenCV kullanıyorum.
 
-</details>
-
-<details>
-<summary><b>☕ Beni Daha İyi Tanı</b></summary>
-<br>
-
-| Soru | Cevap |
-|:-----|:------|
-| Python'a ne zaman başladın? | Üniversitede bir hoca sağ olsun... |
-| Günde kaç kahve? | Kanımda %30 kafein dolaşıyor |
-| Favori IDE? | VSCode + Vim tuşları |
-| En büyük başarın? | Modeli train edip ilk seferde çalıştırmak (efsane!) |
-| En büyük hatan? | pip install yapıp sudo istemeseydi keşke |
-| Hedef? | Deep Learning modellerini herkesin kullanacağı ürünlere dönüştürmek |
+[Deneyimlerim ve eğitimim ↗](https://www.alpersah.com/#experience)
 
 </details>
-
----
-
-## 📬 İletişim
-
-| Platform | Bağlantı |
-|:---------|:---------|
-| 📧 Email | [alpersahin6363@gmail.com](mailto:alpersahin6363@gmail.com) |
-| 🔗 LinkedIn | [linkedin.com/in/alpersahin11](https://linkedin.com/in/alpersahin11) |
-| 🏆 Kaggle | [kaggle.com/alpersah11](https://kaggle.com/alpersah11) |
-| 🌐 Website | [alpersah.com](https://alpersah.com) |
-
----
-
-<div align="center">
-
-*🐍 Built with Python, 🔥 trained with PyTorch, ☕ powered by Coffee*
-
-⭐ Hesap yeni, yıldızları bekliyor! ⭐
-
-</div>

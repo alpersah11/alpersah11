@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img">
+<title>Mülakid</title>
+
+<g stroke="#10281f" stroke-width="2.6">
+
+<path d="M25 27H50Q60 27 60 37V43Q60 50 53 51V59L42 51H33Q25 51 25 43Z" fill="#10281f"/>
+<path d="M25 24H49Q58 24 58 33V41Q58 48 50 49V56L40 49H33Q25 49 25 41Z" fill="#fff5da"/>
+<path d="M5 20Q5 8 17 8H34Q46 8 46 20V27Q46 38 35 38H26L13 47V37Q5 35 5 27Z" fill="#ff9757"/>
+<path d="M16 23H16.3M25 23H25.3M34 23H34.3" stroke-width="4.7"/>
+</g>
+</svg>
